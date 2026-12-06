@@ -13,6 +13,7 @@ I am a long-time programmer with interests including audio, DSP, graphics, music
 - [ChartPlayer](https://github.com/mikeoliphant/ChartPlayer): Visual player for song charts synchronized to music recordings
 - [UILayout](https://github.com/mikeoliphant/UILayout): Cross platform user interface library for C# .NET
 - [AudioDsp](https://github.com/mikeoliphant/AudioDsp): DSP library for FFT, convolution, impulse response, resampling, and pitch detection/shifting
+- [SymDsp](https://github.com/mikeoliphant/SymDsp): Audio DSP in C#, compiled to optimized C++ or .NET
 - [FaustVst](https://github.com/mikeoliphant/FaustVst): Load/edit Faust DSP effects in a VST
 - [Generative](https://github.com/mikeoliphant/Generative): Generative art experiments in C# using Skia (SkiaSharp)
 - [JazzStandards](https://github.com/mikeoliphant/JazzStandards): Chord data for many jazz standards
