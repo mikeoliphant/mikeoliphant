@@ -7,11 +7,11 @@ I am a long-time programmer with interests including audio, DSP, graphics, music
 - [nam-cpu-trainer](https://github.com/mikeoliphant/nam-cpu-trainer): Neural Amp Modeler trainer designed for high performance on CPUs
 - [cpugrad](https://github.com/mikeoliphant/cpugrad): Machine learning library focused on high performance training on CPUs
 - [AudioPlugSharp](https://github.com/mikeoliphant/AudioPlugSharp): Audio plugin framework for .NET
+- [UILayout](https://github.com/mikeoliphant/UILayout): Cross platform user interface library for C# .NET
 - [AudioIOSharp](https://github.com/mikeoliphant/AudioIOSharp): Real-time, allocation-free audio I/O for .NET
-- [SpiceForge](https://github.com/mikeoliphant/SpiceForge): LiveSPICE-based audio circuit editor and live simulator
 - [Stompbox](https://github.com/mikeoliphant/Stompbox): Guitar amplification and effects pedalboard simulation
 - [ChartPlayer](https://github.com/mikeoliphant/ChartPlayer): Visual player for song charts synchronized to music recordings
-- [UILayout](https://github.com/mikeoliphant/UILayout): Cross platform user interface library for C# .NET
+- [SpiceForge](https://github.com/mikeoliphant/SpiceForge): LiveSPICE-based audio circuit editor and live simulator
 - [AudioDsp](https://github.com/mikeoliphant/AudioDsp): DSP library for FFT, convolution, impulse response, resampling, and pitch detection/shifting
 - [SymDsp](https://github.com/mikeoliphant/SymDsp): Audio DSP in C#, compiled to optimized C++ or .NET
 - [FaustVst](https://github.com/mikeoliphant/FaustVst): Load/edit Faust DSP effects in a VST
