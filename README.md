@@ -4,7 +4,7 @@ I am a long-time programmer with interests including audio, DSP, graphics, music
 
 - [neural-amp-modeler-lv2](https://github.com/mikeoliphant/neural-amp-modeler-lv2): Neural Amp Modeler LV2 plugin
 - [NeuralAudio](https://github.com/mikeoliphant/NeuralAudio): High performance C++ library for neural amp modeler and other audio network models
-- [nam-cpu-trainer](https://github.com/mikeoliphant/nam-cpu-trainer): Neural Amp Modeler trainer designed for high performance on both CPU and GPU
+- [nam-cpu-trainer](https://github.com/mikeoliphant/nam-cpu-trainer): Very fast local Neural Amp Modeler (NAM) training on CPU/GPU
 - [cpugrad](https://github.com/mikeoliphant/cpugrad): Machine learning library focused on high performance training on both CPU and GPU
 - [AudioPlugSharp](https://github.com/mikeoliphant/AudioPlugSharp): Audio plugin framework for .NET
 - [UILayout](https://github.com/mikeoliphant/UILayout): Cross platform user interface library for C# .NET
